@@ -1,5 +1,15 @@
 const {CalculaTipo} = require("./index.js");
 
+//Se han elegido los siguientes casos de prueba para la función CalculaTipo:
+// - Vendedor de tipo 5: Ventas = 600, Devoluciones = 0
+// - Vendedor de tipo 4: Ventas = 600, Devoluciones = 100
+// - Vendedor de tipo 3: Ventas = 400, Devoluciones = 100
+// - Vendedor de tipo 2: Ventas = 400, Devoluciones = 300
+// - Vendedor de tipo 1: Ventas = 600, Devoluciones = 400
+// - Vendedor de tipo 0: Ventas = 600, Devoluciones = 600
+// Con estos valores comprobamos los seis tipos de vendedor
+// y las diferentes condiciones de la funcion CalculoTipo.
+
 test("Vendedor de tipo 5", () => {
     expect(CalculaTipo(600, 0)).toBe(5);
 });
